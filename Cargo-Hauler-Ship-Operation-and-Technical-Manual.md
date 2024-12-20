@@ -1,5 +1,7 @@
 **Introduction**
 
+***
+
 Welcome to the Cargo Hauler Ship Operation and Technical Manual. This manual is designed to provide you with a comprehensive understanding of the Cargo Hauler ship, its capabilities, and how to operate it effectively in the vast expanse of the galaxy. Whether you're a seasoned spacefarer or a newcomer to interstellar trade, this guide will equip you with the knowledge needed to navigate the complexities of cargo hauling.
 
 ## **Ship Overview**
