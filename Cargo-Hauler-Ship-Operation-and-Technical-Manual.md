@@ -18,13 +18,13 @@ The Cargo Hauler is a versatile modular spacecraft designed for transporting goo
 
 ## **Operating the Cargo Hauler**
 
-**Starting Your Journey**
+### **Starting Your Journey**
 
 1. **Ship Initialization:** Upon boarding your Cargo Hauler, perform a system check to ensure all components are functioning properly. This includes verifying the integrity of the cargo hold, checking fuel levels, and calibrating navigation systems.
 
 2. **Setting Your Course:** Use the navigation system to select your destination planet. Consider factors such as market demand, potential profits, and the current state of the galaxy when choosing your route.
 
-## **Managing Your Cargo**
+### **Managing Your Cargo**
 
 1. **Purchasing Goods:** Once you've landed on a planet, access the local market to purchase goods. You can buy technology and agricultural products, which can then be transported to other planets for sale.
 
