@@ -4,15 +4,15 @@ Welcome to the Cargo Hauler Ship Operation and Technical Manual. This manual is 
 
 **Ship Overview**
 
-The Cargo Hauler is a versatile spacecraft designed for transporting goods across the galaxy. It is equipped with state-of-the-art technology, robust cargo holds, and advanced navigation systems. The ship's modular design allows for customization based on your specific needs, making it an ideal choice for both short trips and extended voyages.
+The Cargo Hauler is a versatile modular spacecraft designed for transporting goods across the galaxy. It is equipped with state-of-the-art technology, robust cargo holds, adjustable container grips, and advanced navigation systems. The ship's modular design allows for customization based on your specific needs, making it an ideal choice for both short trips and extended voyages.
 
 **Key Features**
 
-- **Cargo Capacity:** The Cargo Hauler boasts a spacious cargo hold capable of carrying a variety of goods, including technology and agricultural products. The hold is designed to maintain optimal conditions for different types of cargo, ensuring their integrity during transit.
+- **Cargo Capacity:** The Cargo Hauler boasts a spacious cargo hold in the basic command module. Its virtually unlimited external container system is capable of carrying a variety of goods, including technology and agricultural products. The hold is designed to maintain optimal conditions for different types of cargo, ensuring their integrity during transit.
 
 - **Navigation System:** Equipped with a sophisticated navigation system, the Cargo Hauler can plot efficient routes to various planets, taking into account factors such as distance, fuel consumption, and potential hazards.
 
-- **Upgradable Systems:** The ship's systems are upgradable, allowing you to enhance its performance in areas such as attack, defense, and speed. Upgrades can be purchased using in-game currency, enabling you to tailor your ship to suit your playstyle.
+- **Upgradable Systems:** The ship's systems are upgradable, allowing you to enhance its performance in areas such as attack, defense, and speed. Upgrades can be purchased using supragalactic currency, enabling you to tailor your ship to suit your playstyle.
 
 - **Interactive Planet Exploration:** Upon landing on a planet, you can interact with the local market, buy and sell goods, and engage in various activities such as building structures and participating in quests.
 
