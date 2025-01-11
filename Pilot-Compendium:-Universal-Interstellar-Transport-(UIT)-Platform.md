@@ -1,4 +1,4 @@
-# Pilot Compendium: Universal Interstellar Transport (UIT) Platform
+# Pilot Compendium: Universal Interstellar Transport (UIT) 
 
 **A Comprehensive Guide for Pilots, Cargo Haulers, Operators, Space Traffic Controllers, and Industrial Networks Developers**
 
