@@ -1,6 +1,15 @@
 Welcome to the Cargo wiki!
 Here you find information about 'Cargo' game development, and additional game materials.
 
+>>> 
+  ╔═══ C Δ R G Ω ═══╗
+
+  ║     Space Trading Saga    ║
+
+  ╚═════════════╝
+         
+
+
 
 ## New Additions
 ### Cargo 1.0a
